@@ -1,0 +1,5 @@
+rank,pipeline_key,algorithm,validation_accuracy,test_accuracy,test_macro_f1,test_weighted_f1
+1,lab_knn,L*a*b* K-Means + KNN,0.96875,0.875,0.8687782805429864,0.8687782805429864
+2,hsv_rf,HSV Histogram + Random Forest,0.9375,0.84375,0.8452682186234818,0.8452682186234818
+3,glcm_rf,Morphology + GLCM + Random Forest,0.78125,0.84375,0.8449800973020787,0.8449800973020787
+4,hsv_svm,HSV Segmentation + Brown Spot Ratio + SVM,1.0,0.84375,0.8404761904761905,0.8404761904761905
